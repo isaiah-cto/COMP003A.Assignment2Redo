@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "COMP003A.Assignment2Redo": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
