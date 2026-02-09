@@ -16,11 +16,11 @@ namespace COMP003A.Assignment2Redo
             string number2 = Console.ReadLine();
             Console.WriteLine($"");
             Console.WriteLine($"");
-            double sum = number1 + number2
-            double average = (number1 + number2) / 2.0
-            double difference = number1 - number2
-            double product = number1 * number2
-            double quotient = number1 / number2
+            Console.WriteLine($"sum = number1 + number2");
+            Console.WriteLine($"average = (number1 + number2) / 2.0");
+            Console.WriteLine($"difference = number1 - number2");
+            Console.WriteLine($"product = number1 * number2");
+            Console.WriteLine($"quotient = number1 / number2");
 
         }
     }
