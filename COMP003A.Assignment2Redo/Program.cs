@@ -20,7 +20,7 @@ namespace COMP003A.Assignment2Redo
             double number1 = double.Parse(input1);
             double number2 = double.Parse(input2);
             double sum = number1 + number2;
-            double average = (number1 + number2 / 2.0);
+            double average = ((number1 + number2) / 2.0);
             double difference = number1 - number2;
             double product = number1 * number2;
             double quotient = number1 / number2;
@@ -29,7 +29,12 @@ namespace COMP003A.Assignment2Redo
             Console.WriteLine($"difference = {difference}");
             Console.WriteLine($"product = {product}");
             Console.WriteLine($"quotient = {quotient}");
-
+            Console.Write($"{number1} > {number2}: ");
+            Console.WriteLine(number1 > number2);
+            Console.Write($"{number1} == {number2}: ");
+            Console.WriteLine(number1 == number2);
+            Console.Write($"{number1} != {number2}: ");
+            Console.WriteLine(number1 != number2);
         }
     }
 }
